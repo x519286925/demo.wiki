@@ -1,1 +1,1 @@
-https://www.imooc.com/article/21356
+详情介绍请查看：https://www.imooc.com/article/21356
